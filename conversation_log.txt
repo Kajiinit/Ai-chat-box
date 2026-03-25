@@ -1,0 +1,60 @@
+
+[2026-02-19 15:22:26.722168]
+User: Manoj
+AI: Welcome to Fidavora! 👋 May I know your name?
+
+[2026-02-19 15:22:32.666317]
+Name: manoj, Email: , Purpose: 
+User: manoj
+AI: Nice to meet you, manoj! Could you please provide your email?
+
+[2026-02-19 15:22:41.178482]
+Name: manoj, Email: iamkedarjung2gmail.com, Purpose: 
+User: iamkedarjung2gmail.com
+AI: Thank you! Are you looking for funds or looking to invest?
+
+[2026-02-19 15:22:47.442950]
+Name: manoj, Email: iamkedarjung2gmail.com, Purpose: looking for funds
+User: looking for funds
+AI: Got it! You are looking to 'looking for funds'. Let's continue our conversation.
+
+[2026-02-19 15:23:16.614332]
+Name: manoj, Email: iamkedarjung2gmail.com, Purpose: looking for funds
+User: sure
+AI: AI server error: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=20)
+
+[2026-02-19 15:32:42.359980]
+Name: manoj, Email: iamkedarjung2gmail.com, Purpose: looking for funds
+User: manoj
+AI: Thank you for contacting Fidavora! We will get back to you soon via email. 📧
+
+[2026-02-19 15:32:48.077614]
+Name: manoj, Email: iamkedarjung2gmail.com, Purpose: looking for funds
+User: sure
+AI: Thank you for contacting Fidavora! We will get back to you soon via email. 📧
+
+[2026-02-19 15:32:51.137765]
+Name: manoj, Email: iamkedarjung2gmail.com, Purpose: looking for funds
+User: sure
+AI: Thank you for contacting Fidavora! We will get back to you soon via email. 📧
+
+[2026-02-19 15:42:40.288203]
+User: hello
+AI: Welcome to Fidavora! 👋 May I know your name?
+
+[2026-02-19 15:42:45.889677]
+Name: manoj, Email: , Purpose: 
+User: manoj
+AI: Nice to meet you, manoj! Could you please provide your email?
+
+[2026-02-19 15:42:53.963774]
+Name: manoj, Email: i amkedarjung@gmail.com, Purpose: 
+User: i amkedarjung@gmail.com
+AI: Thank you! Are you looking for Funds or looking to Invest?
+
+[2026-02-19 15:42:59.148525]
+Name: manoj, Email: i amkedarjung@gmail.com, Purpose: funds
+User: funds
+AI: Great! You are looking for funds. 💼
+
+At Fidavora, we help clients get funding by connecting them with trusted investors. We guide you through the application, documentation, and approval process so it’s smooth and transparent. Your details have been submitted, and you will receive an email shortly with the next steps. ✅

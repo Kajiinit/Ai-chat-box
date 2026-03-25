@@ -1,0 +1,22 @@
+2026-02-19 16:00:07.650873 | User: hello
+2026-02-19 16:00:07.651178 | Fidavora Assistant: Thanks hello! May I have your email?
+2026-02-19 16:00:17.060644 | User: ok
+2026-02-19 16:00:17.062025 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-19 16:00:25.116507 | User: invest
+2026-02-19 16:00:25.118166 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-19 16:00:29.090151 | User: invest
+2026-02-19 16:00:29.090586 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-19 16:00:32.159037 | User: funds
+2026-02-19 16:00:32.160073 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-19 16:00:33.848702 | User: vbcghf
+2026-02-19 16:00:33.849164 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-19 23:41:55.836823 | User: hello
+2026-02-19 23:41:55.838004 | Fidavora Assistant: Thanks hello! May I have your email?
+2026-02-19 23:42:14.296175 | User: hello
+2026-02-19 23:42:14.296621 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-19 23:42:22.171495 | User: invest
+2026-02-19 23:42:22.173371 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-20 00:14:54.583938 | User: jsabvddhe
+2026-02-20 00:14:54.584945 | Fidavora Assistant: Great! Are you looking for Funds or looking to Invest?
+2026-02-20 15:27:47.452614 | User: hello
+2026-02-20 15:27:47.453448 | Fidavora Assistant: Thanks hello! May I have your email?
